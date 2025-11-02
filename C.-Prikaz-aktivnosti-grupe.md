@@ -10,3 +10,14 @@
 > * raspodjela zadataka - uspostava GitHuba, analiza zahtjeva, specifikacije zahtjeva sustava i prezentacija
 > * uspostava WhatsApp i Discord grupa svih članova
 
+2. sastanak
+
+* Datum: 15. listopada 2025.
+* Prisustvovali: F. Bistrović, D. Janđel, N. Jurić, L. Kraljić, M. Majstorović, M. Špoljarić, M. Tušek
+* Teme sastanka:
+
+> * dogovorena vrsta arhitekture (klijent - poslužitelj)
+> * proučavanje Next.js
+> * dogovor o korištenju PostgreSQL
+> * raspodjela daljnjih poslova (frontend, baze, login i registracija bez Google računa)
+> * dogovorene revizije dokumentacije
