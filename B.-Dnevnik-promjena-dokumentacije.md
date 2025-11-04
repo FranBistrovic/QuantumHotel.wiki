@@ -3,3 +3,4 @@
 | 0.1 | Napravljen predložak i napisan početni opis projektnog zadatka | Fran Bistrović | 18.10.2025 |
 | 0.2 | Razrađena analiza zahtjeva | Matija Tušek, Marko Majstorović, Lukas Kraljić | 18.10.2025 |
 | 0.3 | Raspisani obrasci uporabe, dodani pripadni dijagrami i raspisana tablica uključenosti ključnih funkcionalnosti u obrasce uporabe | Marija Špoljarić, Nina Jurić | 19.10.2025 |
+| 0.4 | Ažurirani dijagrami obrazaca uporabe, analiza zahtjeva, specifikacija zahtjeva sustava te dodani sekvencijski dijagrami | Marija Špoljarić, Nina Jurić, Matija Tušek, Marko Majstorović, Dina Janđel | 3.11.2025 |
