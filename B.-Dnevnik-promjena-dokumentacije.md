@@ -5,3 +5,4 @@
 | 0.3 | Raspisani obrasci uporabe, dodani pripadni dijagrami i raspisana tablica uključenosti ključnih funkcionalnosti u obrasce uporabe | Marija Špoljarić, Nina Jurić | 19.10.2025 |
 | 0.4 | Ažurirani dijagrami obrazaca uporabe, analiza zahtjeva, specifikacija zahtjeva sustava te dodani sekvencijski dijagrami | Marija Špoljarić, Nina Jurić, Matija Tušek, Marko Majstorović, Dina Janđel | 3.11.2025 |
 | 0.5 | Razrađena prva verzija opisa arhitekure sustava | Matija Tušek | 4.11.2025 |
+| 0.6 | Dizajnirana i unesena prva verzija baze podataka | Marko Majstorović | 5.11.2025 |
