@@ -12,7 +12,7 @@
 
 2. sastanak
 
-* Datum: 15. listopada 2025.
+* Datum: 2. studenoga 2025.
 * Prisustvovali: F. Bistrović, D. Janđel, N. Jurić, L. Kraljić, M. Majstorović, M. Špoljarić, M. Tušek
 * Teme sastanka:
 
@@ -21,3 +21,14 @@
 > * dogovor o korištenju PostgreSQL
 > * raspodjela daljnjih poslova (frontend, baze, login i registracija bez Google računa)
 > * dogovorene revizije dokumentacije
+
+3. sastanak
+
+* Datum: 7. studenoga 2025.
+* Prisustvovali: F. Bistrović, D. Janđel, N. Jurić, L. Kraljić, M. Majstorović, M. Špoljarić, M. Tušek
+* Teme sastanka:
+
+> * pregled napravljenoga (baza podataka, arhitektura sustava, sekvencijski dijagrami)
+> * dogovoren dizajn
+> * raspodjela daljnjih poslova (Class dijagrami, Frontend, ažuriranje dijagrama)
+> * dogovoreno testiranje prije 1. predaje
