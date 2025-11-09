@@ -7,3 +7,4 @@
 | 0.5 | Razrađena prva verzija opisa arhitekure sustava | Matija Tušek | 4.11.2025 |
 | 0.6 | Dizajnirana i unesena prva verzija baze podataka | Marko Majstorović | 5.11.2025 |
 | 0.7 | Nadopunjen opis projektnog zadatka | Fran Bistrović | 8.11.2025 |
+| 0.8 | Dodani dijagrami razreda | Lukas Kraljić | 10.11.2025 |
