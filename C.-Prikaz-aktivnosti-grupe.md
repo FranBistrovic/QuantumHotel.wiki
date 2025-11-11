@@ -32,3 +32,12 @@
 > * dogovoren dizajn
 > * raspodjela daljnjih poslova (Class dijagrami, Frontend, ažuriranje dijagrama)
 > * dogovoreno testiranje prije 1. predaje
+
+4. sastanak
+
+* Datum: 11. studenoga 2025.
+* Prisustvovali: F. Bistrović, D. Janđel, N. Jurić, L. Kraljić, M. Majstorović, M. Špoljarić, M. Tušek
+* Teme sastanka:
+
+> * pregled i provjera funkcionalnosti prije 1. predaje
+> * pregled dokumentacije prije 1. predaje
