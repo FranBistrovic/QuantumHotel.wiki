@@ -9,3 +9,4 @@
 | 0.7 | Nadopunjen opis projektnog zadatka | Fran Bistrović | 8.11.2025 |
 | 0.8 | Dodani dijagrami razreda | Lukas Kraljić | 10.11.2025 |
 | 0.9 | Dodani dijagrami komponenta i razmještaja | Matija Tušek | 21.12.2025 |
+| 1.0 | Razrađena prva verzija ispitivanja programskog rješenja | Matija Tušek | 11.1.2026 |
