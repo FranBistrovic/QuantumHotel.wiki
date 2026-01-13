@@ -83,6 +83,10 @@
 # Plan rada
 
 Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
+<div>
+  <img src="https://raw.githubusercontent.com/FranBistrovic/QuantumHotel/main/documentation/images/ostalo/word_sastanak.png" alt="WORD dokument"/>
+  <p><i>Slika C.1: Primjer WORD dokumenta</i></p>
+</div>
 
 # Tablica aktivnosti
 
