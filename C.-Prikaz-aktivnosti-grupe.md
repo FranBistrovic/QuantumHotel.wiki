@@ -59,3 +59,12 @@
 
 > * pregled i diskutiranje o rezultatima nakon 1. predaje
 > * podjela zadataka za SPRINT 2
+
+7. sastanak
+
+* Datum: 10. siječnja 2026.
+* Prisustvovali: F. Bistrović, D. Janđel, N. Jurić, L. Kraljić, M. Majstorović, M. Špoljarić, M. Tušek
+* Teme sastanka:
+
+> * komentiranje napravljenoga u SPRINT-u 2 do sada
+> * posljednji zadaci i privođenje SPRINT-a 2 kraju
