@@ -68,3 +68,12 @@
 
 > * komentiranje napravljenoga u SPRINT-u 2 do sada
 > * posljednji zadaci i privođenje SPRINT-a 2 kraju
+
+8. sastanak
+
+* Datum: 13. siječnja 2026.
+* Prisustvovali: F. Bistrović, D. Janđel, N. Jurić, L. Kraljić, M. Majstorović, M. Špoljarić, M. Tušek
+* Teme sastanka:
+
+> * detaljna analiza i testiranje Alpha verzije aplikacije
+> * postavljanje Alpha verzije aplikacije na server
