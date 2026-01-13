@@ -1,3 +1,5 @@
+# Dnevnik sastajanja
+
 1. sastanak
 
 * Datum: 15. listopada 2025.
@@ -77,3 +79,44 @@
 
 > * detaljna analiza i testiranje Alpha verzije aplikacije
 > * postavljanje Alpha verzije aplikacije na server
+
+# Plan rada
+
+Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
+
+# Tablica aktivnosti
+
+| aktivnost | F.B. | D.J. | N.J. | L.K. | M.M. | M.Š. | M.T. |
+|---|---|---|---|---|---|---|---|
+| Upravljanje projektom |  |  |  |  |  |  |  |
+| Opis projektnog zadatka |  |  |  |  |  |  |  |
+| Funkcionalni zahtjevi |  |  |  |  |  |  |  |
+| Opis pojedinih obrazaca |  |  |  |  |  |  |  |
+| Dijagrami obrazaca |  |  |  |  |  |  |  |
+| Sekvencijski dijagrami |  |  |  |  |  |  |  |
+| Opis ostalih zahtjeva |  |  |  |  |  |  |  |
+| Arhitektura i dizajn sustava |  |  |  |  |  |  |  |
+| Baza podataka |  |  |  |  |  |  |  |
+| Dijagram razreda |  |  |  |  |  |  |  |
+| Dijagram stanja |  |  |  |  |  |  |  |
+| Dijagram aktivnosti |  |  |  |  |  |  |  |
+| Dijagram komponenti |  |  |  |  |  |  |  |
+| Korištene tehnologije i alati |  |  |  |  |  |  |  |
+| Ispitivanje programskog rješenja |  |  |  |  |  |  |  |
+| Dijagram razmještaja |  |  |  |  |  |  |  |
+| Upute za puštanje u pogon |  |  |  |  |  |  |  |
+| Dnevnik sastajanja |  |  |  |  |  |  |  |
+| Zaključak i budući rad |  |  |  |  |  |  |  |
+| Popis literature |  |  |  |  |  |  |  |
+| Backend |  |  |  |  |  |  |  |
+| Frontend |  |  |  |  |  |  |  |
+| Puštanje u pogon |  |  |  |  |  |  |  |
+| Učenje programskih alata |  |  |  |  |  |  |  |
+
+# Dijagram pregleda promjena
+
+# Ključni izazovi i rješenja
+
+## Opis izazova
+
+## Rješenja
