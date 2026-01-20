@@ -22,4 +22,4 @@
 
 **Nastavnik:** Vlado Sruk  
 **Asistent:** Miljenko Krhen  
-**Demos:** Ivo Gabud
+**Demonstrator:** Ivo Gabud
