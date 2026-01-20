@@ -11,3 +11,5 @@
 | 0.9 | Dodani dijagrami komponenta i razmještaja | Matija Tušek | 21.12.2025 |
 | 0.10 | Razrađena prva verzija ispitivanja programskog rješenja | Matija Tušek | 11.1.2026 |
 | 0.11 | Dodani dijagrami stanja i aktivnosti | Fran Bistrović, Dina Janđel | 13.1.2026 |
+| 0.12 | Unesena druga verzija baze podataka | Marko Majstorović | 20.1.2026 |
+| 0.13 | Unesene korištene tehnologije i alati | Marko Majstorović | 20.1.2026 |
