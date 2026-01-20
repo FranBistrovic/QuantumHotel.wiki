@@ -13,3 +13,4 @@
 | 0.11 | Dodani dijagrami stanja i aktivnosti | Fran Bistrović, Dina Janđel | 13.1.2026 |
 | 0.12 | Unesena druga verzija baze podataka | Marko Majstorović | 20.1.2026 |
 | 0.13 | Unesene korištene tehnologije i alati | Marko Majstorović | 20.1.2026 |
+| 0.14 | Ažurirana analiza zahtjeva i specifikacija zahtjeva sustava | Marija Špoljarić | 20.1.2026 |
