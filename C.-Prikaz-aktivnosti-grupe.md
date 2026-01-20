@@ -92,30 +92,30 @@ Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
 
 | aktivnost | F.B. | D.J. | N.J. | L.K. | M.M. | M.Š. | M.T. |
 |---|---|---|---|---|---|---|---|
-| Upravljanje projektom |  |  |  |  |8h  | 8h | 10h |
-| Opis projektnog zadatka |  |  |  |  |  |  |  |
+| Upravljanje projektom |  |10h  |  |  |8h  | 8h | 10h |
+| Opis projektnog zadatka |  |4h  |  |  |  |  |  |
 | Funkcionalni zahtjevi |  |  |  |  | 6h | 1h | 5h |
 | Opis pojedinih obrazaca |  |  |  |  |  | 1h |  |
 | Dijagrami obrazaca |  |  |  |  |  | 8h |  |
 | Sekvencijski dijagrami |  |  |  |  |  | 5h |  |
 | Opis ostalih zahtjeva |  |  |  |  |2h  |  | 3h |
-| Arhitektura i dizajn sustava |  |  |  |  |  |  | 5h |
+| Arhitektura i dizajn sustava |  |2h  |  |  |  |  | 5h |
 | Baza podataka |  |  |  |  | 7h |  |  |
 | Dijagram razreda |  |  |  |  |  |  |  |
 | Dijagram stanja |  |  |  |  |  |  |  |
-| Dijagram aktivnosti |  |  |  |  |  |  |  |
+| Dijagram aktivnosti |  |2h  |  |  |  |  |  |
 | Dijagram komponenti |  |  |  |  |  |  | 3h |
 | Korištene tehnologije i alati |  |  |  |  | 2h |  |  |
 | Ispitivanje programskog rješenja |  |  |  |  | 3h |  | 5h |
 | Dijagram razmještaja |  |  |  |  |  |  | 2h |
 | Upute za puštanje u pogon |  |  |  |  |  |  |  |
 | Dnevnik sastajanja |  |  |  |  |  |  |  |
-| Zaključak i budući rad |  |  |  |  |  |  |  |
+| Zaključak i budući rad |  |6h  |  |  |  |  |  |
 | Popis literature |  |  |  |  |  |  |  |
 | Backend |  |  |  |  | 20h |  | 20h |
-| Frontend |  |  |  |  |  | 23h |  |
+| Frontend |  |20h  |  |  |  | 23h |  |
 | Puštanje u pogon |  |  |  |  |  |  |  |
-| Učenje programskih alata |  |  |  |  | 4h | 6h | 5h |
+| Učenje programskih alata |  |5h  |  |  | 4h | 6h | 5h |
 
 # Dijagram pregleda promjena
 
