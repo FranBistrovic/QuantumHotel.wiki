@@ -92,12 +92,12 @@ Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
 
 | aktivnost | F.B. | D.J. | N.J. | L.K. | M.M. | M.Š. | M.T. |
 |---|---|---|---|---|---|---|---|
-| Upravljanje projektom |  |10h  |  |  |8h  | 8h | 10h |
+| Upravljanje projektom |  |10h  | 10h |  |8h  | 8h | 10h |
 | Opis projektnog zadatka |  |4h  |  |  |  |  |  |
 | Funkcionalni zahtjevi |  |  |  |  | 6h | 1h | 5h |
-| Opis pojedinih obrazaca |  |  |  |  |  | 1h |  |
-| Dijagrami obrazaca |  |  |  |  |  | 8h |  |
-| Sekvencijski dijagrami |  |  |  |  |  | 5h |  |
+| Opis pojedinih obrazaca |  |  | 1h |  |  | 1h |  |
+| Dijagrami obrazaca |  |  | 9h |  |  | 8h |  |
+| Sekvencijski dijagrami |  |  | 4h |  |  | 5h |  |
 | Opis ostalih zahtjeva |  |  |  |  |2h  |  | 3h |
 | Arhitektura i dizajn sustava |  |2h  |  |  |  |  | 5h |
 | Baza podataka |  |  |  |  | 7h |  |  |
@@ -113,9 +113,9 @@ Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
 | Zaključak i budući rad |  |6h  |  |  |  |  |  |
 | Popis literature |  |  |  |  |  |  |  |
 | Backend |  |  |  |  | 20h |  | 20h |
-| Frontend |  |20h  |  |  |  | 23h |  |
+| Frontend |  |20h  | 28h |  |  | 23h |  |
 | Puštanje u pogon |  |  |  |  |  |  |  |
-| Učenje programskih alata |  |5h  |  |  | 4h | 6h | 5h |
+| Učenje programskih alata |  |5h  | 5h |  | 4h | 6h | 5h |
 
 # Dijagram pregleda promjena
 
