@@ -101,7 +101,7 @@ Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
 
 | aktivnost | F.B. | D.J. | N.J. | L.K. | M.M. | M.Š. | M.T. |
 |---|---|---|---|---|---|---|---|
-| Upravljanje projektom | 12h | 10h  | 10h |  |8h  | 8h | 10h |
+| Upravljanje projektom | 12h | 10h  | 10h |  |8h  | 10h | 10h |
 | Opis projektnog zadatka | 2h |  |  |  |  |  |  |
 | Funkcionalni zahtjevi | 2h |  |  |  | 6h | 1h | 5h |
 | Opis pojedinih obrazaca |  |  | 1h |  |  | 1h |  |
