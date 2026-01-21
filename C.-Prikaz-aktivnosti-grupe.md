@@ -125,7 +125,7 @@ Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
 | Frontend |  |20h  | 28h |  |  | 23h |  |
 | Puštanje u pogon |  |  |  |  |  |  |  |
 | Učenje programskih alata | 6h | 5h  | 5h |  | 4h | 6h | 5h |
-| Izrada prezentacija i PDF-ova |  | 10h |  |  |  |  |  |
+| Izrada prezentacija i PDF-ova |  | 10h |  |  |  |  | 8h |
 
 # Dijagram pregleda promjena
 
