@@ -19,3 +19,4 @@
 | 0.17 | Ažuriran popis literature | Fran Bistrović | 21.1.2026 |
 | 0.18 | Raspisan zaključak projekta | Fran Bistrović | 21.1.2026 |
 | 0.19 | Ažurirani dijagrami razreda | Lukas Kraljić | 21.1.2026 |
+| 0.20 | Dodano ispitivanje komponenti za UserService | Lukas Kraljić | 21.1.2026 |
