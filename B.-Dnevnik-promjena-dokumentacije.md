@@ -14,3 +14,7 @@
 | 0.12 | Unesena druga verzija baze podataka | Marko Majstorović | 20.1.2026 |
 | 0.13 | Unesene korištene tehnologije i alati | Marko Majstorović | 20.1.2026 |
 | 0.14 | Ažurirana analiza zahtjeva i specifikacija zahtjeva sustava | Marija Špoljarić | 20.1.2026 |
+| 0.15 | Ažuriran opis projektnog zadatka | Fran Bistrović | 21.1.2026 |
+| 0.16 | Ažuriran README.md | Fran Bistrović | 21.1.2026 |
+| 0.17 | Ažuriran popis literature | Fran Bistrović | 21.1.2026 |
+| 0.18 | Raspisan zaključak projekta | Fran Bistrović | 21.1.2026 |
