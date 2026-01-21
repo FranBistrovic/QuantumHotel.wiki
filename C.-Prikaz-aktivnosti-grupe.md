@@ -99,33 +99,33 @@ Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
 
 # Tablica aktivnosti
 
-| aktivnost | F.B. | D.J. | N.J. | L.K. | M.M. | M.Š. | M.T. |
-|---|---|---|---|---|---|---|---|
-| Upravljanje projektom | 12h | 10h  | 10h |  |8h  | 10h | 10h |
-| Opis projektnog zadatka | 2h |  |  |  |  |  |  |
-| Funkcionalni zahtjevi | 2h |  |  |  | 6h | 1h | 5h |
-| Opis pojedinih obrazaca |  |  | 1h |  |  | 1h |  |
-| Dijagrami obrazaca |  |  | 9h |  |  | 8h |  |
-| Sekvencijski dijagrami |  |  | 4h |  |  | 5h |  |
-| Opis ostalih zahtjeva |  |  |  |  |2h  |  | 3h |
-| Arhitektura i dizajn sustava | 1h |2h  |  |  |  |  | 5h |
-| Baza podataka |  |  |  |  | 7h |  |  |
-| Dijagram razreda |  |  |  |  |  |  |  |
-| Dijagram stanja | 2h |  |  |  |  |  |  |
-| Dijagram aktivnosti |  |2h  |  |  |  |  |  |
-| Dijagram komponenti |  |  |  |  |  |  | 3h |
-| Korištene tehnologije i alati |  |  |  |  | 2h |  |  |
-| Ispitivanje programskog rješenja |  |  |  |  | 3h |  | 5h |
-| Dijagram razmještaja |  |  |  |  |  |  | 2h |
-| Upute za puštanje u pogon |  |  |  |  |  |  |  |
-| Dnevnik sastajanja | 1h |  |  |  |  |  |  |
-| Zaključak i budući rad | 2h |  |  |  |  |  |  |
-| Popis literature | 1h |  |  |  |  |  |  |
-| Backend | 12h |  |  |  | 20h |  | 20h |
-| Frontend |  |20h  | 28h |  |  | 23h |  |
-| Puštanje u pogon |  |  |  |  |  |  |  |
-| Učenje programskih alata | 6h | 5h  | 5h |  | 4h | 6h | 5h |
-| Izrada prezentacija i PDF-ova |  | 10h |  |  |  |  | 8h |
+| aktivnost                        | F.B. | D.J. | N.J. | L.K. | M.M. | M.Š. | M.T. |
+|----------------------------------|------|------|------|------|------|------|------|
+| Upravljanje projektom            | 12h  | 10h  | 10h  | 10h  | 8h   | 10h  | 10h  |
+| Opis projektnog zadatka          | 2h   |      |      |      |      |      |      |
+| Funkcionalni zahtjevi            | 2h   |      |      | 2h   | 6h   | 1h   | 5h   |
+| Opis pojedinih obrazaca          |      |      | 1h   |      |      | 1h   |      |
+| Dijagrami obrazaca               |      |      | 9h   |      |      | 8h   |      |
+| Sekvencijski dijagrami           |      |      | 4h   |      |      | 5h   |      |
+| Opis ostalih zahtjeva            |      |      |      |      | 2h   |      | 3h   |
+| Arhitektura i dizajn sustava     | 1h   | 2h   |      |      |      |      | 5h   |
+| Baza podataka                    |      |      |      |      | 7h   |      |      |
+| Dijagram razreda                 |      |      |      | 3h   |      |      |      |
+| Dijagram stanja                  | 2h   |      |      |      |      |      |      |
+| Dijagram aktivnosti              |      | 2h   |      |      |      |      |      |
+| Dijagram komponenti              |      |      |      |      |      |      | 3h   |
+| Korištene tehnologije i alati    |      |      |      |      | 2h   |      |      |
+| Ispitivanje programskog rješenja |      |      |      | 5h   | 3h   |      | 5h   |
+| Dijagram razmještaja             |      |      |      |      |      |      | 2h   |
+| Upute za puštanje u pogon        |      |      |      | 1h   |      |      |      |
+| Dnevnik sastajanja               | 1h   |      |      |      |      |      |      |
+| Zaključak i budući rad           | 2h   |      |      |      |      |      |      |
+| Popis literature                 | 1h   |      |      |      |      |      |      |
+| Backend                          | 12h  |      |      | 30h  | 20h  |      | 20h  |
+| Frontend                         |      | 20h  | 28h  | 20h  |      | 23h  |      |
+| Puštanje u pogon                 |      |      |      | 3h   |      |      |      |
+| Učenje programskih alata         | 6h   | 5h   | 5h   | 1h   | 4h   | 6h   | 5h   |
+| Izrada prezentacija i PDF-ova    |      | 10h  |      |      |      |      | 8h   |
 
 # Dijagram pregleda promjena
 
