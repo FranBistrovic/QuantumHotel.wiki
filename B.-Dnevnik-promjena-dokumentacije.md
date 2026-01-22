@@ -23,3 +23,4 @@
 | 0.21 | Dodane upute za puštanje u pogon | Lukas Kraljić | 21.1.2026 |
 | 0.22 | Uređene korištene tehnologije i alati | Lukas Kraljić | 21.1.2026 |
 | 0.23 | Ažuriran README.md - Tehnologije| Fran Bistrović | 22.1.2026 |
+| 0.24 | Dodano ispitivanje sustava | Lukas Kraljić | 22.1.2026 |
