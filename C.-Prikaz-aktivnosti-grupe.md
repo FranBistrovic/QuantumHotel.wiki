@@ -129,6 +129,10 @@ Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
 
 # Dijagram pregleda promjena
 
+<div>
+  <img src="https://github.com/FranBistrovic/QuantumHotel/blob/master/documentation/images/ostalo/QuantumHotel_graf_aktivnosti.png" alt="Dijagram pregleda promjena"/>
+</div>
+
 # Ključni izazovi i rješenja
 
 ## Opis izazova
