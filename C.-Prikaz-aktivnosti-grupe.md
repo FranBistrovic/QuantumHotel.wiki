@@ -89,6 +89,14 @@
 > * dodijeljeni finalni poslovi oko otklanjanja bugova
 > * dodijeljeni finalni poslovi oko dokumentacije
 
+10. sastanak
+
+* Datum: 23. siječnja 2026.
+* Prisustvovali: F. Bistrović, D. Janđel, N. Jurić, L. Kraljić, M. Majstorović, M. Špoljarić, M. Tušek
+* Teme sastanka:
+
+> * finalni sastanak prije predaje projekta
+
 # Plan rada
 
 Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
@@ -101,7 +109,7 @@ Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
 
 | aktivnost                        | F.B. | D.J. | N.J. | L.K. | M.M. | M.Š. | M.T. |
 |----------------------------------|------|------|------|------|------|------|------|
-| Upravljanje projektom            | 12h  | 10h  | 10h  | 10h  | 8h   | 10h  | 10h  |
+| Upravljanje projektom            | 12h  | 12h  | 12h  | 12h  | 12h   | 12h  | 12h  |
 | Opis projektnog zadatka          | 2h   |      |      |      |      |      |      |
 | Funkcionalni zahtjevi            | 2h   |      |      | 2h   | 6h   | 1h   | 5h   |
 | Opis pojedinih obrazaca          |      |      | 1h   |      |      | 1h   |      |
