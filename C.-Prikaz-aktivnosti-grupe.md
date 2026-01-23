@@ -107,6 +107,8 @@ Plan rada je nakon svakog sastanka bio objavljen u online WORD dokumentu.
 
 # Tablica aktivnosti
 
+> * u upravljanje projektom uključeno je i vrijeme provedeno na sastancima
+
 | aktivnost                        | F.B. | D.J. | N.J. | L.K. | M.M. | M.Š. | M.T. |
 |----------------------------------|------|------|------|------|------|------|------|
 | Upravljanje projektom            | 12h  | 12h  | 12h  | 12h  | 12h   | 12h  | 12h  |
